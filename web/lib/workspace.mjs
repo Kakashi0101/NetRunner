@@ -36,7 +36,7 @@ export async function mutate(s,input,actor){
   const a=s.analyses.find(a=>a.id===input.analysisId);if(!a)throw Error('Análise não encontrada.');
   const f=a.findings.find(f=>f.id===input.findingId);if(!f)throw Error('Achado não encontrado.');
   if(!['Confirmado','Descartado'].includes(input.status))throw Error('Decisão inválida.');
-  const note=required(input.note,'Justificativa',1000);if(note.length<5)throw Error('A justificativa precisa ter ao menos 5 caracteres.');
+  const note=clean(input.note,1000);
   if(!['Alta','Média','Baixa'].includes(input.severity))throw Error('Criticidade inválida.');
   delete f.clientDecision;Object.assign(f,{status:input.status,note,severity:input.severity,reviewedAt:new Date().toISOString(),reviewedBy:actor});a.status='Em revisão';a.releasedAt=null;audit(s,actor,'Achado revisado',`${a.hostname} / ${f.id}: ${f.status}`);
  }else if(op==='hours'){

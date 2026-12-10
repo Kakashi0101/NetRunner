@@ -8,3 +8,6 @@
 /* Comfortable reading sizes for operational information. */
 td,nav button,.metric>div,.badge,.priority-row strong,.activity-list strong{font-size:14px}th,.row-link small,.priority-row small,.activity-list small,.metric>p,.chart-note,.legend>div,.donut span,.hint{font-size:13px}.metric>strong{font-size:34px}
 .recent td,.recent th{padding-left:13px;padding-right:13px}.recent td:nth-child(2){white-space:normal;min-width:100px}.recent td:nth-child(5),.recent th:nth-child(5),.recent td:nth-child(6),.recent th:nth-child(6){display:none}.recent .row-link{gap:8px}.recent .device-icon{display:none}@media print{.report-document:not(.printing-report),.report-document:not(.printing-report) *{visibility:hidden!important}.printing-report,.printing-report *{visibility:visible!important}}
+
+.finding-chevron{transition:transform .18s ease;flex-shrink:0}.finding-chevron.is-open{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.finding-chevron{transition:none}}

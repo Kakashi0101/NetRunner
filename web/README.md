@@ -8,9 +8,11 @@ Plataforma de diagnóstico estático de configurações Cisco IOS/IOS-XE para co
 2. Cadastrar cliente, plano e um ambiente.
 3. Enviar arquivo `.cfg` ou `.txt` UTF-8 de até 256 KB, autorizado e previamente conferido, ou usar o exemplo sintético.
 4. Conferir inventário e 24 verificações determinísticas. Ausência de evidência é marcada como informação a confirmar.
-5. Confirmar ou descartar cada achado com justificativa e criticidade; registrar tempo.
+5. Confirmar ou descartar cada achado com justificativa opcional e criticidade; registrar tempo.
 6. Liberar o relatório. Alterações na revisão ou no tempo revogam a liberação.
 7. Acompanhar ações e exportar relatório JSON ou imprimir/salvar PDF pelo navegador.
+
+Os achados aparecem recolhidos. Clique no item ou na seta para abrir a validação.
 
 O botão **Explorar demonstração** cria três clientes fictícios e análises identificadas como sintéticas. Remover demonstração preserva os registros do usuário.
 
@@ -22,7 +24,7 @@ O botão **Explorar demonstração** cria três clientes fictícios e análises 
 | Importação Cisco | Validação de formato/tamanho, mascaramento de padrões de segredo e descarte do arquivo bruto |
 | Inventário | Hostname, versão, interfaces, VLANs, SVIs e rotas estáticas |
 | Diagnóstico | 24 regras com evidência, criticidade e recomendação |
-| Revisão humana | Confirmar/descartar, justificativa, ajuste de criticidade, responsável e data |
+| Revisão humana | Confirmar/descartar, justificativa opcional, ajuste de criticidade, responsável e data |
 | Liberação controlada | Todos os achados revisados e tempo registrado |
 | Portal do cliente | Somente relatórios liberados dos clientes autorizados ao e-mail autenticado; aceite/rejeição com justificativa |
 | Histórico | Comparação entre arquivos do mesmo equipamento/ambiente em ciclos diferentes |
@@ -69,4 +71,4 @@ npm run build
 
 ## Validação
 
-43 testes automatizados cobrem as 24 regras, entradas inválidas, mascaramento, inventário, franquias, duplicação por ciclo, decisões, bloqueios de liberação, revogação e isolamento por identificadores nas funções de domínio. A autorização real de dois usuários distintos no portal requer ensaio com contas autorizadas após compartilhamento.
+44 testes automatizados cobrem as 24 regras, entradas inválidas, mascaramento, inventário, franquias, duplicação por ciclo, decisões, bloqueios de liberação, revogação e isolamento por identificadores nas funções de domínio. A autorização real de dois usuários distintos no portal requer ensaio com contas autorizadas após compartilhamento.
