@@ -72,3 +72,9 @@ npm run build
 ## Validação
 
 44 testes automatizados cobrem as 24 regras, entradas inválidas, mascaramento, inventário, franquias, duplicação por ciclo, decisões, bloqueios de liberação, revogação e isolamento por identificadores nas funções de domínio. A autorização real de dois usuários distintos no portal requer ensaio com contas autorizadas após compartilhamento.
+
+## Casos da apresentação de 10 minutos
+
+Ao abrir o workspace, a aplicação prepara uma única vez dois casos inteiramente fictícios: **Horizonte Alimentos / SW-HORIZONTE-01** e **Aurora Metalúrgica / SW-AURORA-02**. Ambos incluem análise e relatório liberado com revisão explicitamente simulada. Há Telnet, HTTP, SSHv1, PortFast em uplink entre switches e BPDU Guard desabilitado em porta de borda. O segundo caso acrescenta comunidade SNMP com escrita. Nenhum loop, incidente real ou interrupção foi medido.
+
+Os casos aparecem em Diagnósticos e Relatórios. O botão Remover demonstração os remove sem recriá-los automaticamente. Registros reais existentes são preservados. Configurações reproduzíveis em `examples/presentation/`.
